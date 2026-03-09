@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0d0e13">
+  <title>LUTHORS — Official</title>
+  <link rel="icon" type="image/png" href="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png">
+
+  <meta name="description" content="LUTHORS — official website. New music, tour dates, and merch.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="LUTHORS">
+
+  <meta property="og:type"        content="website">
+  <meta property="og:site_name"   content="LUTHORS">
+  <meta property="og:title"       content="LUTHORS — Official">
+  <meta property="og:description" content="New music, tour dates, and merch.">
+  <meta property="og:url"         content="https://luthors.com/">
+
+  <meta name="twitter:card"  content="summary_large_image">
+  <meta name="twitter:site"  content="@luthors">
+  <meta name="twitter:title" content="LUTHORS — Official">
+
+  <link rel="canonical" href="https://luthors.com/">
+
+  <link rel="preload" as="image" href="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" fetchpriority="high">
+
+  <!--
+    Fonts:
+      Space Grotesk — display headings (geometric, confident)
+      Inter          — body copy (legible, neutral)
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <div class="preloader__logo">
+        <img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="LUTHORS" class="preloader__logo-img">
+      </div>
+      <div class="preloader__track">
+        <div class="preloader__fill"></div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ============================================================
+       HEADER / NAVBAR
+  ============================================================ -->
+  <header class="header" id="header">
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+
+      <a href="#home" class="logo" aria-label="LUTHORS — go to home">
+        <img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="LUTHORS" class="logo-img">
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu" role="list">
+        <li><a href="#home"       class="nav-link active">Home</a></li>
+        <li><a href="#music"      class="nav-link">Music</a></li>
+        <li><a href="#artists"    class="nav-link">Artists</a></li>
+        <li><a href="#contact"    class="nav-link">Contact</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ==========================================================
+         HERO — Full-bleed artist photo, name at bottom
+    ========================================================== -->
+    <section class="hero" id="home" aria-label="LUTHORS — Official">
+
+      <!-- Two gliding photo strips — top row + bottom row, both looping left -->
+      <div class="hero__photo-bg" aria-hidden="true">
+
+        <!-- Top strip: alternating ras + jack, 8 unique photos doubled for seamless loop -->
+        <div class="hero__strip hero__strip--top">
+          <div class="hero__strip-inner">
+            <img src="img/collage/ras1.png" alt="" class="hero__strip-img" loading="eager" fetchpriority="high">
+            <img src="img/collage/jack1.png" alt="" class="hero__strip-img" loading="eager">
+            <img src="img/collage/ras8.png" alt="" class="hero__strip-img" loading="eager">
+            <img src="img/collage/jack2.png" alt="" class="hero__strip-img" loading="eager">
+            <img src="img/collage/ras3.png" alt="" class="hero__strip-img" loading="eager">
+            <img src="img/collage/jack3.png" alt="" class="hero__strip-img" loading="eager">
+            <img src="img/collage/ras4.png" alt="" class="hero__strip-img" loading="eager">
+            <img src="img/collage/jack4.png" alt="" class="hero__strip-img" loading="eager">
+            <!-- duplicate set for seamless loop -->
+            <img src="img/collage/ras1.png" alt="" class="hero__strip-img">
+            <img src="img/collage/jack1.png" alt="" class="hero__strip-img">
+            <img src="img/collage/ras8.png" alt="" class="hero__strip-img">
+            <img src="img/collage/jack2.png" alt="" class="hero__strip-img">
+            <img src="img/collage/ras3.png" alt="" class="hero__strip-img">
+            <img src="img/collage/jack3.png" alt="" class="hero__strip-img">
+            <img src="img/collage/ras4.png" alt="" class="hero__strip-img">
+            <img src="img/collage/jack4.png" alt="" class="hero__strip-img">
+          </div>
+        </div>
+
+        <!-- Bottom strip: remaining 5 photos doubled for seamless loop -->
+        <div class="hero__strip hero__strip--btm">
+          <div class="hero__strip-inner">
+            <img src="img/collage/ras5.png" alt="" class="hero__strip-img" loading="eager">
+            <img src="img/collage/jack5.png" alt="" class="hero__strip-img" loading="eager">
+            <img src="img/collage/ras6.png" alt="" class="hero__strip-img" loading="eager">
+            <img src="img/collage/ras7.png" alt="" class="hero__strip-img" loading="eager">
+            <img src="img/collage/ras8.png" alt="" class="hero__strip-img" loading="eager">
+            <!-- duplicate set for seamless loop -->
+            <img src="img/collage/ras5.png" alt="" class="hero__strip-img">
+            <img src="img/collage/jack5.png" alt="" class="hero__strip-img">
+            <img src="img/collage/ras6.png" alt="" class="hero__strip-img">
+            <img src="img/collage/ras7.png" alt="" class="hero__strip-img">
+            <img src="img/collage/ras8.png" alt="" class="hero__strip-img">
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ras3 portrait layered on top of the collage -->
+      <div class="hero__portrait" aria-hidden="true">
+        <img src="img/collage/ras3.png" alt="" class="hero__portrait-img">
+      </div>
+
+      <!-- Gradient overlay darkening bottom + top edges -->
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <!-- Cyber backdrop layer — z-index 2, sits behind the cut-out subject -->
+      <div class="hero__cyber-layer" aria-hidden="true">
+
+        <!-- Scrolling LED sign strip — dual-copy for seamless loop -->
+        <div class="hero__led-strip">
+          <div class="hero__led-inner">
+            <img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true"><img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="" class="led-logo" aria-hidden="true">
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Logo — own positioned element so mix-blend-mode reaches the hero backdrop -->
+      <div class="hero__logo-wrap">
+        <img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="LUTHORS" class="hero__logo" fetchpriority="high" loading="eager">
+      </div>
+
+      <!-- CTA — separate positioned element, no blend mode -->
+      <div class="hero__center">
+        <a href="https://open.spotify.com/artist/50hG9iDLjUxFQs2R2rc9sN?si=HyIcQD49Tf2D5ltYE54ILQ" target="_blank" rel="noopener" class="btn btn--primary hero__cta">Listen Now</a>
+      </div>
+
+      <!-- Social links — minimal text list, bottom-left -->
+      <nav class="hero__streaming" aria-label="Follow on streaming platforms">
+        <a href="#" class="streaming-btn">Spotify</a>
+        <a href="#" class="streaming-btn">Apple Music</a>
+        <a href="#" class="streaming-btn">YouTube</a>
+        <a href="#" class="streaming-btn">SoundCloud</a>
+        <a href="https://www.instagram.com/luthorsmusic/" target="_blank" rel="noopener" class="streaming-btn">Instagram</a>
+      </nav>
+
+      <!-- Scroll cue -->
+      <a href="#music" class="hero__scroll-cue" aria-label="Scroll down">
+        <span class="scroll-dot" aria-hidden="true"></span>
+        <span class="scroll-text">Scroll</span>
+      </a>
+
+    </section>
+
+    <!-- ==========================================================
+         SOCIAL LINKS — follow us everywhere
+    ========================================================== -->
+    <section class="socials" aria-label="Follow LUTHORS">
+      <div class="container">
+        <ul class="socials__list">
+          <li><a href="#" class="socials__link">Spotify</a></li>
+          <li><a href="#" class="socials__link">Apple Music</a></li>
+          <li><a href="https://www.youtube.com/@LuthorsMusic" target="_blank" rel="noopener" class="socials__link">YouTube</a></li>
+          <li><a href="#" class="socials__link">SoundCloud</a></li>
+          <li><a href="https://www.instagram.com/luthorsmusic/" target="_blank" rel="noopener" class="socials__link">Instagram</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         MUSIC — Live Spotify embed (auto-updates with new releases)
+    ========================================================== -->
+    <section class="release" id="music" aria-labelledby="release-heading">
+      <div class="container">
+        <div class="release__layout">
+
+          <!-- Left: copy -->
+          <div class="release__copy">
+            <p class="section-eyebrow">Catalog</p>
+            <h2 class="section-heading" id="release-heading">Every track.<br>One place.</h2>
+            <p class="release__lead">New drops show up here the moment they go live — no updates needed.</p>
+            <a href="https://open.spotify.com/artist/50hG9iDLjUxFQs2R2rc9sN?si=rxxqyA94SZOpf8KsKJzESw" target="_blank" rel="noopener" class="btn btn--primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+              Open on Spotify
+            </a>
+          </div>
+
+          <!-- Right: live embed -->
+          <div class="release__embed">
+            <iframe
+              src="https://open.spotify.com/embed/artist/50hG9iDLjUxFQs2R2rc9sN?utm_source=generator&theme=0"
+              width="100%"
+              height="460"
+              frameborder="0"
+              allowfullscreen
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              loading="lazy"
+              title="LUTHORS on Spotify"
+            ></iframe>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         THE DUO — Artist spotlights for ylm shwty & idkjack
+         Primary: LUTHORS group identity
+         Secondary: individual artist cards with solo links
+    ========================================================== -->
+    <section class="artists" id="artists" aria-labelledby="artists-heading">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-heading" id="artists-heading">Meet the Artists</h2>
+          <p class="artists__lead">
+            LUTHORS is where two worlds become one — two distinct voices,
+            one shared sound. Get to know the people behind the music.
+          </p>
+        </header>
+      </div>
+
+      <div class="artists__grid">
+
+          <!-- ylm shwty (Rasmus) -->
+          <div class="artist-col">
+            <article class="artist-card artist-card--a">
+              <div class="artist-card__avatar" aria-hidden="true">
+                <img src="img/collage/ras1.png" alt="ylm shwty">
+              </div>
+              <div class="artist-card__actions">
+                <a href="https://open.spotify.com/artist/3jUsUXS7J4xR3UbHUuy7th?si=ynQsQR2sTT6MLWhJiCiEBg" target="_blank" rel="noopener" class="streaming-btn streaming-btn--sm" aria-label="ylm shwty on Spotify">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
+                  </svg>
+                  <span class="btn-label">Spotify</span>
+                </a>
+                <a href="https://www.instagram.com/ylmshwty/" target="_blank" rel="noopener" class="streaming-btn streaming-btn--sm" aria-label="ylm shwty on Instagram">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/>
+                  </svg>
+                  <span class="btn-label">Instagram</span>
+                </a>
+              </div>
+              <div class="artist-card__body">
+                <h3 class="artist-card__name">ylm shwty</h3>
+                <p class="artist-card__solo-label">Solo work</p>
+              </div>
+            </article>
+            <p class="artist-card__bio">
+              Producer, songwriter, and sonic architect. ylm shwty brings
+              the atmospheric layers and melodic depth that define the
+              LUTHORS sound — blending emotion with precision.
+            </p>
+          </div>
+
+          <!-- idkjack (Jack) -->
+          <div class="artist-col">
+            <article class="artist-card artist-card--b">
+              <div class="artist-card__avatar" aria-hidden="true">
+                <img src="img/collage/jack1.png" alt="idkjack">
+              </div>
+              <div class="artist-card__actions">
+                <a href="https://open.spotify.com/artist/5KpPvlBtQQCf0Jt836PyJX?si=svP7J07XRBKIl8fyps8FDQ" target="_blank" rel="noopener" class="streaming-btn streaming-btn--sm" aria-label="idkjack on Spotify">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
+                  </svg>
+                  <span class="btn-label">Spotify</span>
+                </a>
+                <a href="https://www.instagram.com/jackidkjack/" target="_blank" rel="noopener" class="streaming-btn streaming-btn--sm" aria-label="idkjack on Instagram">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/>
+                  </svg>
+                  <span class="btn-label">Instagram</span>
+                </a>
+              </div>
+              <div class="artist-card__body">
+                <h3 class="artist-card__name">idkjack</h3>
+                <p class="artist-card__solo-label">Solo work</p>
+              </div>
+            </article>
+            <p class="artist-card__bio">
+              Vocalist, lyricist, and storyteller. idkjack's raw honesty
+              and razor-sharp writing shape the emotional core of
+              everything LUTHORS creates — turning silence into something felt.
+            </p>
+          </div>
+
+      </div>
+    </section>
+
+
+    <!-- ==========================================================
+         NEWSLETTER — mailing list sign-up
+    ========================================================== -->
+    <section class="newsletter" id="contact" aria-labelledby="newsletter-heading">
+      <div class="container">
+        <div class="newsletter__inner">
+
+          <h2 class="section-heading" id="newsletter-heading">Join the Mailing List</h2>
+          <p class="newsletter__desc">First to know. First to hear it.</p>
+
+          <form class="newsletter__form" id="newsletterForm" novalidate aria-label="Join LUTHORS mailing list">
+            <div class="newsletter__field">
+              <input
+                type="email"
+                id="newsletterEmail"
+                name="email"
+                class="newsletter__input"
+                placeholder="your@email.com"
+                required
+                autocomplete="email"
+                aria-required="true"
+                aria-describedby="newsletterError"
+              >
+              <button type="submit" class="btn btn--primary">Subscribe</button>
+            </div>
+            <span id="newsletterError" class="form-error" role="alert" aria-live="polite"></span>
+            <p class="newsletter__success" id="newsletterSuccess" aria-live="polite" hidden>
+              You're in. We'll be in touch.
+            </p>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+
+      <div class="footer__top">
+
+        <!-- Brand -->
+        <div class="footer__brand">
+          <a href="#home" class="footer__logo" aria-label="LUTHORS — scroll to top">
+            <img src="img/logo/LUTHOR_HIGH_9874X3282_PIXEL.png" alt="LUTHORS" class="footer__logo-img">
+          </a>
+<ul class="footer__social" role="list">
+            <li>
+              <a href="https://www.instagram.com/luthorsmusic/" target="_blank" rel="noopener" class="footer__icon-link" aria-label="Instagram">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="footer__icon-link" aria-label="TikTok">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.31 6.31 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.2 8.2 0 004.79 1.52V6.75a4.85 4.85 0 01-1.02-.06z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://open.spotify.com/artist/50hG9iDLjUxFQs2R2rc9sN?si=rxxqyA94SZOpf8KsKJzESw" target="_blank" rel="noopener" class="footer__icon-link" aria-label="Spotify">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/@LuthorsMusic" target="_blank" rel="noopener" class="footer__icon-link" aria-label="YouTube">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Nav -->
+        <div class="footer__col">
+          <p class="footer__col-heading">Navigate</p>
+          <ul class="footer__links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#music">Music</a></li>
+            <li><a href="#artists">Artists</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer__col">
+          <p class="footer__col-heading">Get in Touch</p>
+          <ul class="footer__links">
+            <li><a href="mailto:press@luthors.com">press@luthors.com</a></li>
+            <li><a href="mailto:booking@luthors.com">booking@luthors.com</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; <span id="currentYear"></span> LUTHORS. All rights reserved.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+  <script src="js/script.js" defer></script>
+
+  <button
+    id="backToTop"
+    class="back-to-top"
+    aria-label="Scroll back to top"
+    hidden
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+         stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+         aria-hidden="true">
+      <path d="M12 19V5"/>
+      <path d="M5 12l7-7 7 7"/>
+    </svg>
+  </button>
+
+  <!-- ============================================================
+       EMAIL SIGNUP POPUP MODAL
+       Shown after 5 s on first visit (sessionStorage gate).
+       Closed by: backdrop click · close button · Escape · "No thanks"
+  ============================================================ -->
+  <div
+    class="email-modal"
+    id="emailModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="emailModalHeading"
+    hidden
+  >
+    <div class="email-modal__backdrop" id="emailModalBackdrop" aria-hidden="true"></div>
+
+    <div class="email-modal__card">
+
+      <button class="email-modal__close" id="emailModalClose" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+             width="18" height="18" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+
+      <p class="section-eyebrow">Exclusive Access</p>
+      <h2 class="email-modal__heading" id="emailModalHeading">Join the Inner Circle</h2>
+      <p class="email-modal__desc">First to hear new music, early ticket drops, and members-only content from LUTHORS.</p>
+
+      <form class="email-modal__form" id="emailModalForm" novalidate>
+        <input
+          type="email"
+          id="emailModalInput"
+          name="email"
+          class="newsletter__input email-modal__input"
+          placeholder="your@email.com"
+          required
+          autocomplete="email"
+          aria-required="true"
+          aria-describedby="emailModalError"
+        >
+        <button type="submit" class="btn btn--primary email-modal__submit">Subscribe</button>
+        <span id="emailModalError" class="form-error" role="alert" aria-live="polite"></span>
+      </form>
+
+      <p class="email-modal__success" id="emailModalSuccess" hidden>
+        You're in. We'll be in touch.
+      </p>
+
+      <button class="email-modal__skip" id="emailModalSkip">No thanks</button>
+
+    </div>
+  </div>
+
+</body>
+</html>
